@@ -1,0 +1,10 @@
+closed form, sphere on the interface : 60.97 ohm
+grid refinement (staircase error is first order):
+    6 cells/radius  h = 0.3333 mm   Z =  70.21 ohm   error 15.16 %
+   12 cells/radius  h = 0.1667 mm   Z =  65.63 ohm   error  7.66 %
+   24 cells/radius  h = 0.0833 mm   Z =  63.21 ohm   error  3.68 %
+   Richardson extrapolation -> residual error about 0.30 %
+   power split at hemisphere contact: 43.5 % to myocardium (sigma ratio 43.5 %)
+
+impedance 64 -> 76 ohm,  tissue share 18 -> 77 %,  lesion 232 -> 581 mm^3
+  figure -> /mnt/data/project/EM_Project_CardiacAblation/figures/m4_tissue.png

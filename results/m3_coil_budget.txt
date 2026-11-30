@@ -1,0 +1,9 @@
+conductor length per coil : 340.9 m
+resistance per coil       : 36.28 mohm
+dissipation per coil      : 1.451 kW   (both coils 2.90 kW)
+current density           : 1.23 A/mm^2
+force between the coils   : 690.3 N (attractive)
+lumped free-convection dT : 260 K  -> cannot run uncooled
+Ulaby 4-14 check          : 6.86e-4 ohm
+ampere definition check   : 2.00e-07 N/m
+  figure -> /mnt/data/project/EM_Project_CardiacAblation/figures/m3_coil_budget.png

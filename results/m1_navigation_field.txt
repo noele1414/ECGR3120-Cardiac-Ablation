@@ -1,0 +1,12 @@
+coil: a = 350 mm, d = 350 mm, N = 155, I = 200 A  ->  NI = 31000 A-turns
+centre field      : 79.642 mT   closed form 79.641 mT   error 0.001 %
+segment convergence at z = 100 mm on the axis of one loop:
+     24 segments   error   1.24424 %
+     48 segments   error   0.30912 %
+     96 segments   error   0.07716 %
+    192 segments   error   0.01928 %
+    384 segments   error   0.00482 %
+    768 segments   error   0.00121 %
+uniformity +-50 mm: 0.0469 %  (single coil 2.98 %)
+uniformity in the +-50 mm cube: 0.249 %
+  figure -> /mnt/data/project/EM_Project_CardiacAblation/figures/m1_navigation_field.png

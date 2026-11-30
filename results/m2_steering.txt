@@ -1,0 +1,12 @@
+tip magnet: r = 1.0 mm, L = 4.0 mm, m = 13.00 mA.m^2
+shaft stiffness k = 1.00 mN.m/rad
+net force in a uniform field : 2.814e-16 N  (must be ~0)
+torque, loop integral        : -0.4961 mN.m
+torque, m x B                : -0.4961 mN.m  (agree to 0.01 parts in 10^3)
+m|B| at the baseline field   : 1.03 mN.m
+
+commanded -> achieved (deg):
+     40 mT :  30 ->  10.1   60 ->  19.4   75 ->  23.4
+     80 mT :  30 ->  15.2   60 ->  29.9   75 ->  36.8
+    160 mT :  30 ->  20.2   60 ->  40.3   75 ->  50.1
+  figure -> /mnt/data/project/EM_Project_CardiacAblation/figures/m2_steering.png
