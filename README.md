@@ -26,7 +26,6 @@
 - [Design Recommendation](#design-recommendation)
 - [Validation and Limitations](#validation-and-limitations)
 - [Project Deliverables](#project-deliverables)
-- [Authors and Acknowledgments](#authors-and-acknowledgments)
 
 ## Project Overview
 
@@ -206,8 +205,3 @@ The model uses simplified coil geometry, catheter mechanics, tissue properties, 
 [![YouTube](https://img.shields.io/badge/YouTube-Watch%20Demonstration-red?logo=youtube)](YOUR_VIDEO_URL)
 -->
 
-## Authors and Acknowledgments
-
-**Project team:** [Add your name and team members]
-
-Course-provided starter code, simulation drivers, and acceptance tests form the foundation of this project. The completed mathematical implementations and resulting analysis are documented in the project report. Disclose any AI assistance in accordance with course requirements.
