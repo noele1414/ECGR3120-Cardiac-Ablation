@@ -1,4 +1,4 @@
-# Team member names: ____________________
+# Team member names: ______Noel Evans______________
 """MILESTONE 1 — the navigation field.  YOUR WORK.
 
 Work through emlab/warmup.py and scripts/m0_warmup.py before starting here.
