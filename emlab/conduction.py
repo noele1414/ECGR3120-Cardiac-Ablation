@@ -1,4 +1,4 @@
-# Team member names: ____________________
+# Team member names: ____Noel Evans________________
 """MILESTONE 4 — current in tissue.  YOUR WORK, with the linear algebra provided.
 
 We solve  div(sigma grad V) = 0  on an (r, z) grid, which is legal because
