@@ -197,7 +197,7 @@ The model uses simplified coil geometry, catheter mechanics, tissue properties, 
 ## Project Deliverables
 
 - [Final project report (PDF)](Cardiac_Ablation_Report.pdf) — replace this file with the final reformatted report.
-- **YouTube demonstration:** pending upload. Replace this line with the video link or use the badge template below.
+- **YouTube demonstration:** https://youtu.be/pgHQLnAcJwE
 - [Acceptance test program](check.py) · [Test suite](tests/) · [Saved test results](results/test_results.txt)
 - [Python dependencies](requirements.txt)
 
